@@ -2,7 +2,7 @@
 
 An Excel model that estimates what a supplier's price per part **should** be for a small CNC-machined 6061 aluminium bracket, built up from material, machining, setup, SG&A and margin. A procurement team can use it to challenge a supplier's quote and to see which cost drivers are worth negotiating.
 
-**Base case: about US$5.47 per part at an order of 500 parts.**
+**Base case: About US$5.47 per part at an order of 500 parts.**
 
 ## Why I built it
 
@@ -10,7 +10,7 @@ Procurement teams often compare quotes without knowing what a part should cost. 
 
 ## The part and the assumptions
 
-- Bracket cut from a 1.1" x 1.1" x 1.35" block of 6061 aluminium, with two slots. Stock weight is about 0.072 kg, calculated from the block volume and a density of about 2.70 g/cm3.
+- Bracket cut from a 1.1" x 1.1" x 1.35" block of 6061 aluminium, with two slots. Stock weight is about 0.072 kg, calculated from the block volume and a density of about 2.70 g/cm^3.
 - Prices are in US$. All inputs have a low, base and high value on the `Inputs` sheet, each with its source or reasoning.
 
 | Input | Base | Low to High | Source |
@@ -36,7 +36,7 @@ SG&A and margin are shares of the selling price (as they are in annual reports),
 
 ## What the sensitivity analysis shows
 
-![Sensitivity chart](images/sensitivity-chart.png)
+![Sensitivity chart](sensitivity-chart.png)
 
 I moved each input from its low to its high value, one at a time, with everything else at base.
 
